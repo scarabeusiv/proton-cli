@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/ProtonMail/gluon v0.17.0
-	github.com/ProtonMail/go-proton-api v0.0.0-20261102101905-79fbe0626d9b
+	github.com/ProtonMail/go-proton-api v0.0.0-20261228093748-997ca04b8c3b
 	github.com/ProtonMail/gopenpgp/v2 v2.11.1
 	golang.org/x/sys v0.51.0
 )
@@ -27,11 +27,11 @@ require (
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/sirupsen/logrus v1.9.4 // indirect
 	gitlab.com/c0b/go-ordered-json v0.0.0-20201030195603-febf46534d5a // indirect
-	golang.org/x/crypto v0.58.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/exp v0.0.0-20260312153236-7ab1446f8b90 // indirect
-	golang.org/x/net v0.62.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )
 
 replace github.com/go-resty/resty/v2 => github.com/ProtonMail/resty/v2 v2.0.0-20250929142426-e3dc6308c80b
